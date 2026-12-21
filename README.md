@@ -395,3 +395,6 @@ python pytorch/finetune.py evaluate --config_path=./configs/pointpillars/livox/x
 > * tensorrt compare blog : https://blog.csdn.net/Small_Munich/article/details/102489147
 > * wait for update & best wishes.
 
+## License for contributions by HSqure
+
+[MITNC-1.0](LICENSE-HSqure) applies only to original code and documentation contributed by HSqure in this fork. Upstream code remains under the [MIT License](LICENSE). Other third-party material, including model weights and datasets, retains its original terms.
