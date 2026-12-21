@@ -1,5 +1,7 @@
 # PointPillars Pytorch
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE-HSqure) HSqure contributions only
+
 Welcome to PointPillars(This is origin from nuTonomy/second.pytorch ReadMe.txt).
 
 This repo demonstrates how to reproduce the results from
